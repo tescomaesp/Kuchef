@@ -483,68 +483,315 @@ const PRODUCTS = [
   {
     grupo: "Kuchef+",
     ref: "HO904285",
-    nombre: "Pulverizador de aceite 100 ml Kuchef+",
+    nombre: "Pulverizador de aceite 100 ml",
     extra: "Dosifica el aceite en spray",
+    nuevo: true,
     imagen:  "https://cdn.shopify.com/s/files/1/0904/4633/2287/files/HO904285.jpg?v=1785417652&width=600",
     imagen2: "https://cdn.shopify.com/s/files/1/0904/4633/2287/files/HO904285_use.jpg?v=1785417652&width=600",
     url: "https://www.tescomaonline.es/products/pulverizador-aceite-100-ml-kuchef",
-    nuevo: true,
-    variantes: [
-      /* compare_at_price viene null: sin oferta cargada todavía.
-         Añade "antes: 00.00" cuando se configure el precio. */
-      { id: 58032932815231, nombre: "Único", precio: 12.90, stock: true }
-    ]
+    variantes: [{ id: 58032932815231, nombre: "Único", precio: 12.90, stock: true }]
   },
   {
     grupo: "Kuchef+",
     ref: "HO904261",
-    nombre: "Pack 3 utensilios de cocina Kuchef+",
+    nombre: "Pack 3 utensilios de cocina",
     extra: "No rayan el antiadherente",
     url: "https://www.tescomaonline.es/products/pack-3-utensilios-de-cocina-kuchef",
-    variantes: [{ id: null, nombre: "Único", precio: null, stock: true }]
+    variantes: [{ id: null, nombre: "Único", precio: 19.90, stock: true }]
   },
   {
     grupo: "Kuchef+",
     ref: "HO904184",
-    nombre: "Lote 2 sartenes Kuchef+ 20 y 24 cm",
-    extra: "Antiadherente de piedra natural, sin PFOA ni PFOS",
+    nombre: "Lote 2 sartenes 20 y 24 cm",
+    extra: "Piedra natural, sin PFOA ni PFOS",
     url: "https://www.tescomaonline.es/products/lote-2-sartenes-kuchef-20-24cm",
-    variantes: [{ id: null, nombre: "Ø 20 + Ø 24 cm", precio: null, stock: true }]
+    variantes: [{ id: null, nombre: "Único", precio: 29.90, stock: true }]
   },
   {
     grupo: "Kuchef+",
     ref: "HO904193",
-    nombre: "Lote 2 sartenes Kuchef+ 20 y 24 cm",
-    extra: "Inducción completa · piedra natural, sin PFOA ni PFOS",
+    nombre: "Lote 2 sartenes 20 y 24 cm",
+    extra: "Inducción completa · piedra natural",
     url: "https://www.tescomaonline.es/products/lote-2-sartenes-kuchef-20-24cm-full",
-    variantes: [{ id: null, nombre: "Ø 20 + Ø 24 cm", precio: null, stock: true }]
+    variantes: [{ id: null, nombre: "Único", precio: 35.90, stock: true }]
   },
   {
     grupo: "Kuchef+",
     ref: "HO904166",
-    nombre: "Lote 3 sartenes Kuchef+ 18, 22 y 26 cm",
-    extra: "Antiadherente de piedra natural, sin PFOA ni PFOS",
+    nombre: "Lote 3 sartenes 18, 22 y 26 cm",
+    extra: "Piedra natural, sin PFOA ni PFOS",
     url: "https://www.tescomaonline.es/products/lote-3-sartenes-kuchef-18-22-26cm",
-    variantes: [{ id: null, nombre: "Ø 18 + Ø 22 + Ø 26 cm", precio: null, stock: true }]
+    variantes: [{ id: null, nombre: "Único", precio: 39.90, stock: true }]
   },
   {
     grupo: "Kuchef+",
     ref: "HO904175",
-    nombre: "Lote 3 sartenes Kuchef+ 18, 22 y 26 cm",
-    extra: "Inducción completa · piedra natural, sin PFOA ni PFOS",
+    nombre: "Lote 3 sartenes 18, 22 y 26 cm",
+    extra: "Inducción completa · piedra natural",
     url: "https://www.tescomaonline.es/products/lote-3-sartenes-kuchef-18-22-26cm-full",
-    variantes: [{ id: null, nombre: "Ø 18 + Ø 22 + Ø 26 cm", precio: null, stock: true }]
+    variantes: [{ id: null, nombre: "Único", precio: 55.90, stock: true }]
   },
   {
-    grupo: "Agatha",
+    grupo: "Titan LUXE",
+    ref: "HO904292",
+    nombre: "Sartén de titanio 20 cm",
+    extra: "Titanio puro, sin antiadherentes",
+    url: "https://www.tescomaonline.es/products/sarten-titanio-20-cm-titan-luxe",
+    variantes: [{ id: null, nombre: "Único", precio: 63.90, stock: true }]
+  },
+  {
+    grupo: "Titan LUXE",
+    ref: "HO904308",
+    nombre: "Sartén de titanio 24 cm",
+    extra: "Titanio puro, sin antiadherentes",
+    url: "https://www.tescomaonline.es/products/sarten-titanio-24-cm-titan-luxe",
+    variantes: [{ id: null, nombre: "Único", precio: 75.90, stock: true }]
+  },
+  {
+    grupo: "Titan LUXE",
+    ref: "HO904315",
+    nombre: "Sartén de titanio 26 cm",
+    extra: "Titanio puro, sin antiadherentes",
+    url: "https://www.tescomaonline.es/products/sarten-titanio-26-cm-titan-luxe",
+    variantes: [{ id: null, nombre: "Único", precio: 83.90, stock: true }]
+  },
+  {
+    grupo: "Titan LUXE",
+    ref: "HO904322",
+    nombre: "Tabla de cortar de titanio 36,5 × 25 cm",
+    extra: "Con cuchillo afilador",
+    url: "https://www.tescomaonline.es/products/tabla-cortar-titanio-36-5x25cm-titan-luxe-c-afila",
+    variantes: [{ id: null, nombre: "Único", precio: 42.90, stock: true }]
+  },
+  {
+    grupo: "SteelPLAIN",
+    ref: "HO904339",
+    nombre: "Sartén de acero inoxidable 20 cm",
+    extra: "Superficie Aero Texture, apta para horno",
+    url: "https://www.tescomaonline.es/products/sarten-acero-inoxidable-20-cm-steelplain",
+    variantes: [{ id: null, nombre: "Único", precio: 49.90, stock: true }]
+  },
+  {
+    grupo: "SteelPLAIN",
+    ref: "HO904346",
+    nombre: "Sartén de acero inoxidable 24 cm",
+    extra: "Superficie Aero Texture, apta para horno",
+    url: "https://www.tescomaonline.es/products/sarten-acero-inoxidable-24-cm-steelplain",
+    variantes: [{ id: null, nombre: "Único", precio: 59.90, stock: true }]
+  },
+  {
+    grupo: "SteelPLAIN",
+    ref: "HO904353",
+    nombre: "Sartén de acero inoxidable 26 cm",
+    extra: "Superficie Aero Texture, apta para horno",
+    url: "https://www.tescomaonline.es/products/sarten-acero-inoxidable-26-cm-steelplain",
+    variantes: [{ id: null, nombre: "Único", precio: 69.90, stock: true }]
+  },
+  {
+    grupo: "SteelPLAIN",
+    ref: "HO904360",
+    nombre: "Tabla de cortar de acero inoxidable 36,5 × 25 cm",
+    extra: "Con cuchillo afilador",
+    url: "https://www.tescomaonline.es/products/tabla-cortar-acero-inox-36-5x25cm-steelplain-c-afi",
+    variantes: [{ id: null, nombre: "Único", precio: 25.90, stock: true }]
+  },
+  {
+    grupo: "Vajillas",
+    ref: "HO904506",
+    nombre: "Vajilla Terra Coral, 12 piezas",
+    extra: "Servicio para 4",
+    url: "https://www.tescomaonline.es/products/vajilla-terra-coral-12-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 69.99, stock: true }]
+  },
+  {
+    grupo: "Vajillas",
+    ref: "HO904513",
+    nombre: "Vajilla Terra Ocean, 12 piezas",
+    extra: "Servicio para 4",
+    url: "https://www.tescomaonline.es/products/vajilla-terra-ocean-12-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 69.99, stock: true }]
+  },
+  {
+    grupo: "Vajillas",
+    ref: "HO904520",
+    nombre: "Vajilla Terra Forest, 12 piezas",
+    extra: "Servicio para 4",
+    url: "https://www.tescomaonline.es/products/vajilla-terra-forest-12-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 69.99, stock: true }]
+  },
+  {
+    grupo: "Vajillas",
+    ref: "HO904537",
+    nombre: "Vajilla Terra Amber, 12 piezas",
+    extra: "Servicio para 4",
+    url: "https://www.tescomaonline.es/products/vajilla-terra-amber-12-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 69.99, stock: true }]
+  },
+  {
+    grupo: "Vajillas",
+    ref: "HO904544",
+    nombre: "Vajilla Heritage Green, 12 piezas",
+    extra: "Servicio para 4",
+    url: "https://www.tescomaonline.es/products/vajilla-heritage-green-12-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 69.99, stock: true }]
+  },
+  {
+    grupo: "Vajillas",
+    ref: "HO904551",
+    nombre: "Vajilla Heritage White, 12 piezas",
+    extra: "Servicio para 4",
+    url: "https://www.tescomaonline.es/products/vajilla-heritage-white-12-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 69.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904568",
+    nombre: "Taza mug Terra Coral pequeña, 4 uds.",
+    url: "https://www.tescomaonline.es/products/taza-mug-terra-coral-pequena-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 15.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904575",
+    nombre: "Taza mug Terra Ocean pequeña, 4 uds.",
+    url: "https://www.tescomaonline.es/products/taza-mug-terra-ocean-pequena-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 15.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904582",
+    nombre: "Taza mug Terra Forest pequeña, 4 uds.",
+    url: "https://www.tescomaonline.es/products/taza-mug-terra-forest-pequena-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 15.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904599",
+    nombre: "Taza mug Terra Amber pequeña, 4 uds.",
+    url: "https://www.tescomaonline.es/products/taza-mug-terra-amber-pequena-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 15.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904605",
+    nombre: "Taza mug Terra Coral grande, 4 uds.",
+    url: "https://www.tescomaonline.es/products/taza-mug-terra-coral-grande-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 17.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904612",
+    nombre: "Taza mug Terra Ocean grande, 4 uds.",
+    url: "https://www.tescomaonline.es/products/taza-mug-terra-ocean-grande-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 17.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904629",
+    nombre: "Taza mug Terra Forest grande, 4 uds.",
+    url: "https://www.tescomaonline.es/products/taza-mug-terra-forest-grande-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 17.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904636",
+    nombre: "Taza mug Terra Amber grande, 4 uds.",
+    url: "https://www.tescomaonline.es/products/taza-mug-terra-amber-grande-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 17.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904643",
+    nombre: "Bol 14 cm Terra Coral, 4 uds.",
+    url: "https://www.tescomaonline.es/products/bol-14cm-terra-coral-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 19.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904650",
+    nombre: "Bol 14 cm Terra Ocean, 4 uds.",
+    url: "https://www.tescomaonline.es/products/bol-14cm-terra-ocean-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 19.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904667",
+    nombre: "Bol 14 cm Terra Forest, 4 uds.",
+    url: "https://www.tescomaonline.es/products/bol-14cm-terra-forest-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 19.99, stock: true }]
+  },
+  {
+    grupo: "Tazas y boles",
+    ref: "HO904674",
+    nombre: "Bol 14 cm Terra Amber, 4 uds.",
+    url: "https://www.tescomaonline.es/products/bol-14cm-terra-amber-4-pzs",
+    variantes: [{ id: null, nombre: "Único", precio: 19.99, stock: true }]
+  },
+  {
+    grupo: "Cubiertos",
+    ref: "HO904391",
+    nombre: "Juego 4 cubiertos Arya",
+    extra: "Acero inoxidable 18/10",
+    url: "https://www.tescomaonline.es/products/jgo-4-cubiertos-arya-acero-inoxidable-18-10",
+    variantes: [{ id: null, nombre: "Único", precio: 24.99, stock: true }]
+  },
+  {
+    grupo: "Cubiertos",
+    ref: "HO904407",
+    nombre: "Juego 4 cubiertos Arya Velvet cobre",
+    extra: "Acero inoxidable 18/10",
+    url: "https://www.tescomaonline.es/products/jgo-4-cubiertos-arya-velvet-cobre-18-10",
+    variantes: [{ id: null, nombre: "Único", precio: 47.99, stock: true }]
+  },
+  {
+    grupo: "Cubiertos",
+    ref: "HO904452",
+    nombre: "Juego 4 cubiertos Arya Velvet champán",
+    extra: "Acero inoxidable 18/10",
+    url: "https://www.tescomaonline.es/products/jgo-4-cubiertos-arya-velvet-champan-18-10",
+    variantes: [{ id: null, nombre: "Único", precio: 47.99, stock: true }]
+  },
+  {
+    grupo: "Cubiertos",
+    ref: "HO904414",
+    nombre: "Juego 4 cubiertos Lunar, mango beige",
+    extra: "Acero mate 18/10",
+    url: "https://www.tescomaonline.es/products/jgo-4-cubiertos-lunar-acero-mate-18-10-mango-beige",
+    variantes: [{ id: null, nombre: "Único", precio: 61.99, stock: true }]
+  },
+  {
+    grupo: "Cubiertos",
+    ref: "HO904438",
+    nombre: "Juego 4 cubiertos Lunar, mango marrón",
+    extra: "Acero mate 18/10",
+    url: "https://www.tescomaonline.es/products/jgo-4-cubiertos-lunar-acero-mate18-10-mango-marron",
+    variantes: [{ id: null, nombre: "Único", precio: 61.99, stock: true }]
+  },
+  {
+    grupo: "Cubiertos",
+    ref: "HO904445",
+    nombre: "Juego 4 cubiertos Lunar, mango negro",
+    extra: "Acero mate 18/10",
+    url: "https://www.tescomaonline.es/products/jgo-4-cubiertos-lunar-acero-mate-18-10-mango-negro",
+    variantes: [{ id: null, nombre: "Único", precio: 61.99, stock: true }]
+  },
+  {
+    grupo: "Conservación",
     ref: "HO904254",
     nombre: "Bolsa térmica con 2 contenedores Agatha",
-    extra: "Contenedores de borosilicato de 1 l y 0,6 l",
-    /* Fotos incrustadas: aún no están subidas a Shopify */
-    imagen: "BOLSA_AGATHA",
+    extra: "Borosilicato de 1 l y 0,6 l",
+    imagen:  "BOLSA_AGATHA",
     imagen2: "CAJA_AGATHA",
     url: "https://www.tescomaonline.es/products/bolsa-termica-2-contenedores-1l-0-6l-agatha",
-    variantes: [{ id: null, nombre: "1 l + 0,6 l", precio: null, stock: true }]
+    variantes: [{ id: null, nombre: "Único", precio: 32.90, stock: true }]
+  },
+  {
+    grupo: "Conservación",
+    ref: "HO904421",
+    nombre: "Set 8 contenedores herméticos FreshBox Glass",
+    extra: "Cristal, cierre hermético",
+    url: "https://www.tescomaonline.es/products/set-8-contenedores-hermeticos-freshbox-glass",
+    variantes: [{ id: null, nombre: "Único", precio: 39.90, stock: true }]
   }
 ];
 
