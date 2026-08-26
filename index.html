@@ -342,7 +342,10 @@ h1,h2,h3{font-family:var(--fuente);font-weight:var(--peso-titulo);letter-spacing
   display:flex;width:100%;justify-content:center;align-items:center;border:0;
   border-radius:var(--radio);background:var(--boton);color:var(--boton-texto);
   font-family:inherit;font-size:13px;font-weight:500;letter-spacing:.1rem;
-  text-transform:uppercase;padding:12px 20px;cursor:pointer;min-height:44px;
+  /* El botón es un <a>, así que hay que quitarle el subrayado
+     que el navegador pone por defecto a los enlaces. */
+  text-transform:uppercase;text-decoration:none;
+  padding:12px 20px;cursor:pointer;min-height:44px;
   transition:opacity var(--duracion) ease;
 }
 .btn:hover{opacity:.85}
